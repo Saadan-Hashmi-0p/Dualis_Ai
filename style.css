@@ -1,0 +1,102 @@
+
+[data-testid="stAppViewContainer"] {
+    background-color:#2E2E2E; 
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+.custom-header {
+    position: absolute;
+    top: -80px;     
+    right: 10px;  
+    color:whitesmoke !important;
+    z-index: 999;  
+}
+
+[data-testid="stSidebar"] {
+    background-color:wheat;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+span[data-testid="stIconMaterial"] {
+    color:white !important;  
+    border-radius: 5px !important;
+    padding: 4px !important;
+    cursor: pointer;
+}
+
+span[data-testid="stIconMaterial"]:hover {
+    background-color: #d63031 !important;
+    color: white !important;
+}
+
+
+
+[data-testid="stSidebar"] * {
+    color: black !important;
+}
+
+
+
+.block-container {
+    padding-top: 0rem !important;
+}
+
+header[data-testid="stHeader"] {
+    background: none;
+    height: 0rem;
+}
+
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+
+
+
+div[data-testid="stTextInput"] > div > div > input {
+    padding-right: 50px !important;
+}
+
+
+div[data-testid="stTextInput"] {
+    position: relative !important;
+}
+
+div[data-testid="stFormSubmitButton"] > button {
+    position: absolute !important;
+    right: 8px !important;
+    top: 50% !important;
+    transform: translateY(-140%) !important; 
+    z-index: 10 !important;
+
+    background-color: black !important;
+    border: none !important;
+    border-radius: 100% !important;
+
+    width: 36px !important;
+    height: 36px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    padding: 0 !important;
+    font-size: 0 !important; 
+    line-height: 0 !important;
+    overflow: hidden !important;
+
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.15);
+    transition: all 0.2s ease-in-out;
+}
+
+
+div[data-testid="stFormSubmitButton"] > button::after {
+    content: "";
+    font-size: 16px;
+    color: white;
+    font-weight: bold;
+    line-height: 1 !important;
+}
+
+
+div[data-testid="stFormSubmitButton"] > button:hover {
+    background-color: #357ABD !important;
+    transform: translateY(-135%) scale(1.05) !important;
+}
